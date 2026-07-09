@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hide & Show Sidebar</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <aside class="sidebar" id="sidebar">
+        <h2>My Menu</h2>
+        <ul>
+            <li>🏠 Home</li>
+            <li>👤 Profile</li>
+            <li>📦 Products</li>
+            <li>📞 Contact</li>
+            <li>⚙️ Settings</li>
+        </ul>
+    </aside>
+    <main class="content">
+        <button id="toggleBtn">
+            ☰ Menu
+        </button>
+        <h1>User info</h1>
+            <input type="text" id="searchInput" placeholder="Search name...">
+        <table id="userTable">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>English Name</th>
+                <th>Khmer Name</th>
+                <th>Gender</th>
+                <th>Check-In</th>
+                <th>Check-Out</th>
+                <th>Total-Hours</th>
+            </tr>
+        </thead>
+
+        <tbody id="tableBody">
+
+        </tbody>
+    </table>
+    </main>
+</body>
+</html>
